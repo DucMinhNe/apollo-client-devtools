@@ -15,7 +15,7 @@ export function UnknownErrorModal({ open }: ErrorModalProps) {
       </Modal.Header>
       <Modal.Body>
         <Modal.Description>
-          An unknown error occured. <br />
+          An unknown error occurred. <br />
           If this error persists, please open an issue on GitHub.
         </Modal.Description>
       </Modal.Body>
